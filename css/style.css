@@ -1,0 +1,276 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.clear {
+  clear: both;
+}
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding-inline: 15px;
+  padding-block: 60px;
+}
+.title {
+  font-size: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.disc {
+  color: #877e7e;
+  font-size: 22px;
+  text-align: center;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+/* Start hero section  */
+
+.container .hero {
+  float: left;
+  width: 50%;
+}
+.container .hero .info {
+  padding-right: 30px;
+}
+.container .logo {
+  text-align: center;
+}
+.container .hero h1 {
+  font-size: 50px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+.container .hero p {
+  padding: 10px;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.container .hero .but button {
+  padding: 15px 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.container .hero .but .start {
+  background-color: black;
+  color: white;
+  margin-right: 15px;
+}
+.container .logo img {
+  width: 350px;
+  border-radius: 20px;
+}
+/* End hero section  */
+
+/* Start why_choose section  */
+.why_choose_info {
+  text-align: center;
+  max-width: 80%;
+  margin: auto;
+}
+
+.why_choose_card {
+  margin-top: 60px;
+}
+.cards {
+  float: left;
+  width: 33.333%;
+  padding: 10px;
+  min-height: 360px;
+}
+.cards .card {
+  padding: 20px;
+  border-radius: 10px;
+}
+.why_choose_card .cards .card h3 {
+  font-size: 20px;
+  margin-block: 20px;
+}
+.why_choose_card .cards .card p {
+  color: #877e7e;
+  line-height: 1.6;
+}
+.cards .one {
+  background-color: oklch(88.2% 0.059 254.128);
+  border: 1px solid;
+  border-color: oklch(88.2% 0.059 254.128);
+}
+.cards .two {
+  background-color: oklch(95% 0.052 163.051);
+  border: 1px solid;
+  border-color: oklch(90.5% 0.093 164.15);
+}
+.cards .three {
+  background-color: oklch(94.6% 0.033 307.174);
+  border: 1px solid;
+  border-color: oklch(90.2% 0.063 306.703);
+}
+/* End why_choose section  */
+/* Start testmoniais section  */
+
+.testmoniais .float {
+  float: left;
+  width: 50%;
+  text-align: start;
+}
+.testmoniais .Just_gym h2 {
+  margin-bottom: 30px;
+  font-size: 25px;
+}
+.testmoniais .Just_gym .group {
+  margin-bottom: 15px;
+}
+.testmoniais .Just_gym .group h4 {
+  padding-block: 10px;
+  font-size: 20px;
+}
+.testmoniais .Just_gym .group p {
+  color: #877e7e;
+}
+.testmoniais .images {
+  padding-right: 30px;
+}
+.testmoniais .images img {
+  width: 100%;
+}
+/* End testmoniais section  */
+/* Start membership section  */
+.membership {
+  padding-block: 20px;
+  background-color: aliceblue;
+}
+.fl {
+  float: left;
+  width: 50%;
+}
+.fl img {
+  border-radius: 50%;
+}
+.membership .card_members .card {
+  padding: 10px;
+}
+.member_info h4 {
+  padding: 10px;
+}
+.member_disc {
+  margin-top: 25px;
+  padding-bottom: 60px;
+}
+.membership .numbers {
+  padding: 25px;
+  border-radius: 10px;
+  background-color: oklch(0.86 0 0 / 0.26);
+}
+.membership .numbers .number {
+  float: left;
+  width: 25%;
+  padding: 20px;
+}
+.membership .numbers .number .num_tit {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* End membership section  */
+/* Start membership_form section  */
+.membership_form .container {
+  text-align: start;
+}
+.membership_form form {
+  padding: 30px;
+  margin-top: 50px;
+  background-color: #eee;
+  border-radius: 10px;
+}
+.membership_form form .input_name .name {
+  float: left;
+  width: 50%;
+}
+.membership_form form .input_name label {
+  padding-right: 10px;
+  font-size: 20px;
+  display: inline;
+}
+.membership_form form .input_name input {
+  width: 50%;
+}
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+input {
+  padding: 15px 20px;
+  border: 1px solid #979797;
+  border-radius: 10px;
+  width: 100%;
+}
+.mr {
+  margin-top: 30px;
+}
+form select {
+  padding: 20px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 10px;
+}
+form textarea {
+  width: 100%;
+  padding: 30px 20px;
+}
+button.form {
+  padding: 15px 20px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+form p {
+  text-align: center;
+  padding: 20px;
+  color: #877e7e;
+}
+/* End membership_form section  */
+/* Start footer  */
+footer {
+  padding: 50px 20px;
+  background-color: oklch(21% 0.034 264.665);
+}
+footer .sectionfoot {
+  padding-bottom: 30px;
+  border-bottom: 1px solid;
+  border-color: oklch(37.3% 0.034 259.733);
+}
+footer .sectionfoot .foot {
+  float: left;
+  width: 33.333%;
+}
+footer .sectionfoot .links {
+  padding-left: 50px;
+}
+footer h4,
+h5 {
+  color: white;
+  font-size: 18px;
+}
+footer h4 {
+  font-size: 22px;
+  padding-bottom: 20px;
+}
+footer a,
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: oklch(70.7% 0.022 261.325);
+}
+/* End footer  */
